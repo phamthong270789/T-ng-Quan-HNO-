@@ -42,9 +42,9 @@ async function moi(raw){
 }
 function hien(h){document.open();document.write(h);document.close();
  setTimeout(()=>{const b=document.createElement('button');b.textContent='Khóa';b.style.cssText='position:fixed;right:12px;bottom:12px;z-index:99;border:1px solid #cbd5e1;background:#fff;color:#475569;font:600 12px system-ui;border-radius:999px;padding:8px 12px;cursor:pointer';b.onclick=()=>{try{localStorage.removeItem(KS)}catch(e){}location.reload()};document.body.appendChild(b);
- const w=document.createElement('div');w.style.cssText='position:fixed;left:12px;bottom:12px;z-index:99;display:flex;gap:6px;background:#fff;border:1px solid #cbd5e1;border-radius:999px;padding:4px 8px;box-shadow:0 2px 8px rgba(0,0,0,.12)';
- w.innerHTML='<select aria-label="Năm" style="font:600 14px system-ui;border:0;background:transparent;color:#0f172a;padding:6px 2px"></select><select aria-label="Tháng" style="font:600 14px system-ui;border:0;background:transparent;color:#0f172a;padding:6px 2px"></select>';
- document.body.appendChild(w);const [a,c2]=w.querySelectorAll('select');veChon(a,c2)},50)}
+ const w=document.createElement('div');w.id='chonThang';w.style.cssText='display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px max(8px,3%) 0;padding:8px 12px;background:#EEF3FC;border:1px solid #C9D7F2;border-radius:12px;font:600 14px system-ui;color:#012060';
+ w.innerHTML='<span>Xem tháng:</span><select aria-label="Năm" style="font:600 16px system-ui;padding:6px 8px;border:1px solid #C9D7F2;border-radius:8px;background:#fff;color:#012060"></select><select aria-label="Tháng" style="font:600 16px system-ui;padding:6px 8px;border:1px solid #C9D7F2;border-radius:8px;background:#fff;color:#012060"></select>';
+ document.body.insertBefore(w,document.body.firstChild);const [a,c2]=w.querySelectorAll('select');veChon(a,c2)},50)}
 async function tuPw(v){const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(v.normalize('NFC').trim()),'PBKDF2',false,['deriveBits']);
  return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:b64(ENC.s),iterations:ENC.n,hash:'SHA-256'},base,256))}
 let nho=null;try{nho=localStorage.getItem(KS)}catch(e){}
