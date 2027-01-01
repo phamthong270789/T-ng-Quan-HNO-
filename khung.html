@@ -24,7 +24,7 @@ function veChon(yy,mm){const ys=[...new Set(DS.map(x=>x.m.slice(0,4)))].sort().r
  yy.innerHTML=ys.map(y=>'<option'+(y===y0?' selected':'')+'>'+y+'</option>').join('');
  const ve=()=>{const y=yy.value;mm.innerHTML='';for(let i=1;i<=12;i++){const m=y+'-'+String(i).padStart(2,'0');const co=DS.some(x=>x.m===m);mm.insertAdjacentHTML('beforeend','<option value="'+m+'"'+(m===THANG?' selected':'')+(co?'':' disabled')+'>Tháng '+i+(co?'':' (chưa có)')+'</option>')}};
  ve();yy.onchange=()=>{ve();const o=[...mm.options].filter(x=>!x.disabled);if(o.length)di(o[o.length-1].value)};mm.onchange=()=>di(mm.value)}
-function di(m){if(m&&m!==THANG)location.href=BASE+'thang-'+m+'/'}
+function di(m){if(m&&m!==THANG)location.href=BASE+'thang-'+m+'/?v='+Date.now()}
 const veLai=()=>{const y=document.getElementById('yy');if(y)veChon(y,document.getElementById('mm'));const a=document.querySelectorAll('#chonThang select');if(a.length===2)veChon(a[0],a[1])};
 veLai();fetch(BASE+'thang.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{if(Array.isArray(j)&&j.length){DS=j;veLai()}}).catch(()=>{});
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
