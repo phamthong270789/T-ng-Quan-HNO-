@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "tao_luc": "2027-01-02 21:14 (giờ VN)",
+ "tao_luc": "2027-01-02 21:16 (giờ VN)",
  "link": "https://phamthong270789.github.io/T-ng-Quan-HNO-/",
  "ghi_chu": "Số tổng vùng Hà Nội +, cùng số với trang. Không có tên thợ, mã đơn hay thông tin khách.",
  "ban_kem": {
@@ -1091,23 +1091,23 @@
  },
  "anh": {
   "ban_kem": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem.jpg?v=myei6gl2",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-nho.jpg?v=myei6gl2",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-the.jpg?v=myei6gl2",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem.jpg?v=myei8xvb",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-nho.jpg?v=myei8xvb",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-the.jpg?v=myei8xvb",
    "w": 1024,
    "h": 828
   },
   "ban_kem_ngay": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay.jpg?v=myei6gl2",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-nho.jpg?v=myei6gl2",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-the.jpg?v=myei6gl2",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay.jpg?v=myei8xvb",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-nho.jpg?v=myei8xvb",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-the.jpg?v=myei8xvb",
    "w": 1024,
    "h": 506
   },
   "don_hang_ghld": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld.jpg?v=myei6gl2",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-nho.jpg?v=myei6gl2",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-the.jpg?v=myei6gl2",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld.jpg?v=myei8xvb",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-nho.jpg?v=myei8xvb",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-the.jpg?v=myei8xvb",
    "w": 1024,
    "h": 610
   }
