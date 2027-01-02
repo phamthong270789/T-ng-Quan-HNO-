@@ -1,47 +1,43 @@
 {
  "phien_ban": 1,
- "tao_luc": "2027-01-02 12:32 (giờ VN)",
+ "tao_luc": "2027-01-02 15:35 (giờ VN)",
  "link": "https://phamthong270789.github.io/T-ng-Quan-HNO-/",
  "ghi_chu": "Số tổng vùng Hà Nội +, cùng số với trang. Không có tên thợ, mã đơn hay thông tin khách.",
  "ban_kem": {
   "thang": "2027-01",
   "ngay": "02/01",
-  "tam_tinh_den": "12:23 02/01",
-  "link_cap_nhat": "12:23 02/01/2027",
+  "tam_tinh_den": "15:22 02/01",
+  "link_cap_nhat": "15:23 02/01/2027",
   "vung": {
-   "hom_nay_luot": 20,
-   "hom_nay_so_chi_nhanh_co_ban": 7,
-   "hom_nay_don_giao_lap": 475.5,
-   "thang_luot": 71,
-   "thang_dich_vu": 46,
+   "hom_nay_luot": 30,
+   "hom_nay_so_chi_nhanh_co_ban": 11,
+   "hom_nay_don_giao_lap": 993.3,
+   "thang_luot": 81,
+   "thang_dich_vu": 56,
    "thang_san_pham": 19,
-   "thang_don_giao_lap": 2783,
-   "ty_le": 0.0255,
-   "kpi_dv_da_lam": 5,
+   "thang_don_giao_lap": 3300.8,
+   "ty_le": 0.0245,
+   "kpi_dv_da_lam": 8,
    "muc_tieu_dv": 6090
   },
   "chi_nhanh_chua_ban_hom_nay": [
    "Đông Anh",
-   "Hoài Đức",
    "Sơn Tây",
    "Chương Mỹ",
    "Thường Tín",
    "Văn Lâm",
-   "Hải Phòng",
-   "An Lão",
-   "Tiên Du",
-   "Hạ Long"
+   "Hải Phòng"
   ],
   "chi_nhanh": [
    {
     "chi_nhanh": "Hưng Yên",
     "hom_nay_luot": 5,
-    "hom_nay_don_giao_lap": 34,
+    "hom_nay_don_giao_lap": 55.8,
     "thang_luot": 11,
     "thang_dich_vu": 11,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 180,
-    "ty_le": 0.0611,
+    "thang_don_giao_lap": 201.8,
+    "ty_le": 0.0545,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 170,
     "dat_kpi_dv": 0,
@@ -59,20 +55,20 @@
    },
    {
     "chi_nhanh": "Mạo Khê",
-    "hom_nay_luot": 4,
-    "hom_nay_don_giao_lap": 20,
-    "thang_luot": 4,
-    "thang_dich_vu": 4,
+    "hom_nay_luot": 5,
+    "hom_nay_don_giao_lap": 45,
+    "thang_luot": 5,
+    "thang_dich_vu": 5,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 95,
-    "ty_le": 0.0421,
-    "kpi_dv_da_lam": 1,
+    "thang_don_giao_lap": 120,
+    "ty_le": 0.0417,
+    "kpi_dv_da_lam": 2,
     "muc_tieu_dv": 180,
-    "dat_kpi_dv": 0.0056,
-    "dat_muc_tieu_ban_kem": 0.0222,
+    "dat_kpi_dv": 0.0111,
+    "dat_muc_tieu_ban_kem": 0.0278,
     "dv_sp_theo_ngay": {
      "02": [
-      4,
+      5,
       0
      ]
     }
@@ -80,12 +76,12 @@
    {
     "chi_nhanh": "Gia Lộc",
     "hom_nay_luot": 3,
-    "hom_nay_don_giao_lap": 43,
+    "hom_nay_don_giao_lap": 84,
     "thang_luot": 12,
     "thang_dich_vu": 7,
     "thang_san_pham": 3,
-    "thang_don_giao_lap": 189,
-    "ty_le": 0.0635,
+    "thang_don_giao_lap": 230,
+    "ty_le": 0.0522,
     "kpi_dv_da_lam": 1,
     "muc_tieu_dv": 340,
     "dat_kpi_dv": 0.0029,
@@ -104,12 +100,12 @@
    {
     "chi_nhanh": "Cẩm Phả",
     "hom_nay_luot": 3,
-    "hom_nay_don_giao_lap": 13,
+    "hom_nay_don_giao_lap": 30,
     "thang_luot": 6,
     "thang_dich_vu": 6,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 78,
-    "ty_le": 0.0769,
+    "thang_don_giao_lap": 95,
+    "ty_le": 0.0632,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 190,
     "dat_kpi_dv": 0,
@@ -126,14 +122,58 @@
     }
    },
    {
+    "chi_nhanh": "Hạ Long",
+    "hom_nay_luot": 3,
+    "hom_nay_don_giao_lap": 23,
+    "thang_luot": 6,
+    "thang_dich_vu": 3,
+    "thang_san_pham": 2,
+    "thang_don_giao_lap": 82,
+    "ty_le": 0.0732,
+    "kpi_dv_da_lam": 1,
+    "muc_tieu_dv": 110,
+    "dat_kpi_dv": 0.0091,
+    "dat_muc_tieu_ban_kem": 0.0545,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      2
+     ],
+     "02": [
+      3,
+      0
+     ]
+    }
+   },
+   {
+    "chi_nhanh": "Tam Hiệp",
+    "hom_nay_luot": 3,
+    "hom_nay_don_giao_lap": 58,
+    "thang_luot": 4,
+    "thang_dich_vu": 2,
+    "thang_san_pham": 1,
+    "thang_don_giao_lap": 248.5,
+    "ty_le": 0.0161,
+    "kpi_dv_da_lam": 1,
+    "muc_tieu_dv": 713,
+    "dat_kpi_dv": 0.0014,
+    "dat_muc_tieu_ban_kem": 0.0056,
+    "dv_sp_theo_ngay": {
+     "02": [
+      2,
+      1
+     ]
+    }
+   },
+   {
     "chi_nhanh": "Đông Hưng",
     "hom_nay_luot": 2,
-    "hom_nay_don_giao_lap": 69.5,
+    "hom_nay_don_giao_lap": 144.5,
     "thang_luot": 17,
     "thang_dich_vu": 14,
     "thang_san_pham": 1,
-    "thang_don_giao_lap": 315.5,
-    "ty_le": 0.0539,
+    "thang_don_giao_lap": 390.5,
+    "ty_le": 0.0435,
     "kpi_dv_da_lam": 1,
     "muc_tieu_dv": 550,
     "dat_kpi_dv": 0.0018,
@@ -150,34 +190,62 @@
     }
    },
    {
-    "chi_nhanh": "Tam Hiệp",
+    "chi_nhanh": "An Lão",
     "hom_nay_luot": 2,
-    "hom_nay_don_giao_lap": 24,
-    "thang_luot": 3,
-    "thang_dich_vu": 1,
-    "thang_san_pham": 1,
-    "thang_don_giao_lap": 214.5,
-    "ty_le": 0.014,
-    "kpi_dv_da_lam": 1,
-    "muc_tieu_dv": 713,
-    "dat_kpi_dv": 0.0014,
-    "dat_muc_tieu_ban_kem": 0.0042,
+    "hom_nay_don_giao_lap": 54,
+    "thang_luot": 8,
+    "thang_dich_vu": 2,
+    "thang_san_pham": 7,
+    "thang_don_giao_lap": 138,
+    "ty_le": 0.058,
+    "kpi_dv_da_lam": 2,
+    "muc_tieu_dv": 220,
+    "dat_kpi_dv": 0.0091,
+    "dat_muc_tieu_ban_kem": 0.0364,
     "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      7
+     ],
      "02": [
-      1,
+      2,
+      0
+     ]
+    }
+   },
+   {
+    "chi_nhanh": "Tiên Du",
+    "hom_nay_luot": 2,
+    "hom_nay_don_giao_lap": 123,
+    "thang_luot": 2,
+    "thang_dich_vu": 2,
+    "thang_san_pham": 1,
+    "thang_don_giao_lap": 363,
+    "ty_le": 0.0055,
+    "kpi_dv_da_lam": 0,
+    "muc_tieu_dv": 630,
+    "dat_kpi_dv": 0,
+    "dat_muc_tieu_ban_kem": 0.0032,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
       1
+     ],
+     "02": [
+      2,
+      0
      ]
     }
    },
    {
     "chi_nhanh": "Bắc Giang",
     "hom_nay_luot": 1,
-    "hom_nay_don_giao_lap": 57,
+    "hom_nay_don_giao_lap": 97,
     "thang_luot": 4,
     "thang_dich_vu": 2,
     "thang_san_pham": 2,
-    "thang_don_giao_lap": 268,
-    "ty_le": 0.0149,
+    "thang_don_giao_lap": 308,
+    "ty_le": 0.013,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 460,
     "dat_kpi_dv": 0,
@@ -194,60 +262,24 @@
     }
    },
    {
-    "chi_nhanh": "An Lão",
-    "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 23,
-    "thang_luot": 6,
-    "thang_dich_vu": 0,
-    "thang_san_pham": 7,
-    "thang_don_giao_lap": 107,
-    "ty_le": 0.0561,
-    "kpi_dv_da_lam": 0,
-    "muc_tieu_dv": 220,
-    "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0273,
-    "dv_sp_theo_ngay": {
-     "01": [
-      0,
-      7
-     ]
-    }
-   },
-   {
-    "chi_nhanh": "Hạ Long",
-    "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 13,
-    "thang_luot": 3,
-    "thang_dich_vu": 0,
-    "thang_san_pham": 2,
-    "thang_don_giao_lap": 72,
-    "ty_le": 0.0417,
-    "kpi_dv_da_lam": 1,
-    "muc_tieu_dv": 110,
-    "dat_kpi_dv": 0.0091,
-    "dat_muc_tieu_ban_kem": 0.0273,
-    "dv_sp_theo_ngay": {
-     "01": [
-      0,
-      2
-     ]
-    }
-   },
-   {
     "chi_nhanh": "Hoài Đức",
-    "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 21,
-    "thang_luot": 2,
-    "thang_dich_vu": 1,
+    "hom_nay_luot": 1,
+    "hom_nay_don_giao_lap": 47,
+    "thang_luot": 3,
+    "thang_dich_vu": 2,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 143.5,
-    "ty_le": 0.0139,
+    "thang_don_giao_lap": 169.5,
+    "ty_le": 0.0177,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 480,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0042,
+    "dat_muc_tieu_ban_kem": 0.0063,
     "dv_sp_theo_ngay": {
      "01": [
+      1,
+      0
+     ],
+     "02": [
       1,
       0
      ]
@@ -256,12 +288,12 @@
    {
     "chi_nhanh": "Đông Anh",
     "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 15,
+    "hom_nay_don_giao_lap": 42,
     "thang_luot": 1,
     "thang_dich_vu": 0,
     "thang_san_pham": 1,
-    "thang_don_giao_lap": 183,
-    "ty_le": 0.0055,
+    "thang_don_giao_lap": 210,
+    "ty_le": 0.0048,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 460,
     "dat_kpi_dv": 0,
@@ -276,12 +308,12 @@
    {
     "chi_nhanh": "Văn Lâm",
     "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 12,
+    "hom_nay_don_giao_lap": 31,
     "thang_luot": 1,
     "thang_dich_vu": 0,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 89,
-    "ty_le": 0.0112,
+    "thang_don_giao_lap": 108,
+    "ty_le": 0.0093,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 350,
     "dat_kpi_dv": 0,
@@ -291,12 +323,12 @@
    {
     "chi_nhanh": "Hải Phòng",
     "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 23,
+    "hom_nay_don_giao_lap": 68,
     "thang_luot": 1,
     "thang_dich_vu": 0,
     "thang_san_pham": 1,
-    "thang_don_giao_lap": 250,
-    "ty_le": 0.004,
+    "thang_don_giao_lap": 295,
+    "ty_le": 0.0034,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 570,
     "dat_kpi_dv": 0,
@@ -311,11 +343,11 @@
    {
     "chi_nhanh": "Sơn Tây",
     "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 16,
+    "hom_nay_don_giao_lap": 29,
     "thang_luot": 0,
     "thang_dich_vu": 0,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 104.5,
+    "thang_don_giao_lap": 117.5,
     "ty_le": 0,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 210,
@@ -326,11 +358,11 @@
    {
     "chi_nhanh": "Chương Mỹ",
     "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 10,
+    "hom_nay_don_giao_lap": 22,
     "thang_luot": 0,
     "thang_dich_vu": 0,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 64,
+    "thang_don_giao_lap": 76,
     "ty_le": 0,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 180,
@@ -341,42 +373,22 @@
    {
     "chi_nhanh": "Thường Tín",
     "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 19,
+    "hom_nay_don_giao_lap": 40,
     "thang_luot": 0,
     "thang_dich_vu": 0,
     "thang_san_pham": 0,
-    "thang_don_giao_lap": 127,
+    "thang_don_giao_lap": 148,
     "ty_le": 0,
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 277,
     "dat_kpi_dv": 0,
     "dat_muc_tieu_ban_kem": 0,
     "dv_sp_theo_ngay": {}
-   },
-   {
-    "chi_nhanh": "Tiên Du",
-    "hom_nay_luot": 0,
-    "hom_nay_don_giao_lap": 63,
-    "thang_luot": 0,
-    "thang_dich_vu": 0,
-    "thang_san_pham": 1,
-    "thang_don_giao_lap": 303,
-    "ty_le": 0,
-    "kpi_dv_da_lam": 0,
-    "muc_tieu_dv": 630,
-    "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0,
-    "dv_sp_theo_ngay": {
-     "01": [
-      0,
-      1
-     ]
-    }
    }
   ]
  },
  "don_hang_ghld": {
-  "link_cap_nhat": "09:21 02/01/2027",
+  "link_cap_nhat": "14:50 02/01/2027",
   "ngay": {
    "hom_nay": "2027-01-02",
    "ngay_mai": "2027-01-03",
@@ -384,16 +396,16 @@
   },
   "tong": {
    "hom_nay": {
-    "ml": 81,
-    "spk": 2639
+    "ml": 84,
+    "spk": 3245
    },
    "ngay_mai_cho_giao": {
-    "ml": 49,
-    "spk": 607
+    "ml": 54,
+    "spk": 1049
    },
    "ngay_kia_da_hen": {
-    "ml": 35,
-    "spk": 352
+    "ml": 31,
+    "spk": 351
    },
    "nang_luc": {
     "ml": 249,
@@ -406,16 +418,16 @@
     "kho": "Bắc Giang",
     "tinh": "Bắc Ninh",
     "hom_nay": {
-     "ml": 7,
-     "spk": 195
+     "ml": 6,
+     "spk": 255
     },
     "ngay_mai_cho_giao": {
      "ml": 11,
-     "spk": 91
+     "spk": 108
     },
     "ngay_kia_da_hen": {
      "ml": 3,
-     "spk": 31
+     "spk": 43
     },
     "nang_luc": {
      "ml": 10,
@@ -426,16 +438,16 @@
     "kho": "Tiên Du",
     "tinh": "Bắc Ninh",
     "hom_nay": {
-     "ml": 16,
-     "spk": 247
+     "ml": 18,
+     "spk": 303
     },
     "ngay_mai_cho_giao": {
-     "ml": 0,
-     "spk": 30
+     "ml": 2,
+     "spk": 71
     },
     "ngay_kia_da_hen": {
      "ml": 1,
-     "spk": 30
+     "spk": 27
     },
     "nang_luc": {
      "ml": 30,
@@ -447,11 +459,11 @@
     "tinh": "Hà Nội",
     "hom_nay": {
      "ml": 3,
-     "spk": 76
+     "spk": 84
     },
     "ngay_mai_cho_giao": {
      "ml": 1,
-     "spk": 18
+     "spk": 30
     },
     "ngay_kia_da_hen": {
      "ml": 1,
@@ -466,16 +478,16 @@
     "kho": "Hoài Đức",
     "tinh": "Hà Nội",
     "hom_nay": {
-     "ml": 3,
-     "spk": 109
+     "ml": 4,
+     "spk": 170
     },
     "ngay_mai_cho_giao": {
-     "ml": 0,
-     "spk": 23
+     "ml": 1,
+     "spk": 31
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 6
+     "spk": 8
     },
     "nang_luc": {
      "ml": 15,
@@ -486,16 +498,16 @@
     "kho": "Sơn Tây",
     "tinh": "Hà Nội",
     "hom_nay": {
-     "ml": 2,
-     "spk": 133
+     "ml": 1,
+     "spk": 145
     },
     "ngay_mai_cho_giao": {
-     "ml": 1,
-     "spk": 14
+     "ml": 0,
+     "spk": 42
     },
     "ngay_kia_da_hen": {
      "ml": 3,
-     "spk": 24
+     "spk": 22
     },
     "nang_luc": {
      "ml": 10,
@@ -506,16 +518,16 @@
     "kho": "Tam Hiệp",
     "tinh": "Hà Nội",
     "hom_nay": {
-     "ml": 5,
-     "spk": 181
+     "ml": 7,
+     "spk": 271
     },
     "ngay_mai_cho_giao": {
      "ml": 11,
-     "spk": 48
+     "spk": 68
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 64
+     "spk": 58
     },
     "nang_luc": {
      "ml": 27,
@@ -527,11 +539,11 @@
     "tinh": "Hà Nội",
     "hom_nay": {
      "ml": 2,
-     "spk": 131
+     "spk": 177
     },
     "ngay_mai_cho_giao": {
      "ml": 1,
-     "spk": 26
+     "spk": 37
     },
     "ngay_kia_da_hen": {
      "ml": 1,
@@ -547,15 +559,15 @@
     "tinh": "Hà Nội",
     "hom_nay": {
      "ml": 3,
-     "spk": 245
+     "spk": 266
     },
     "ngay_mai_cho_giao": {
      "ml": 6,
-     "spk": 81
+     "spk": 138
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 25
+     "spk": 32
     },
     "nang_luc": {
      "ml": 20,
@@ -567,15 +579,15 @@
     "tinh": "Hưng Yên",
     "hom_nay": {
      "ml": 1,
-     "spk": 170
+     "spk": 198
     },
     "ngay_mai_cho_giao": {
      "ml": 1,
-     "spk": 36
+     "spk": 68
     },
     "ngay_kia_da_hen": {
      "ml": 2,
-     "spk": 13
+     "spk": 11
     },
     "nang_luc": {
      "ml": 10,
@@ -587,15 +599,15 @@
     "tinh": "Hưng Yên",
     "hom_nay": {
      "ml": 5,
-     "spk": 65
+     "spk": 96
     },
     "ngay_mai_cho_giao": {
      "ml": 5,
-     "spk": 64
+     "spk": 85
     },
     "ngay_kia_da_hen": {
-     "ml": 4,
-     "spk": 19
+     "ml": 0,
+     "spk": 11
     },
     "nang_luc": {
      "ml": 10,
@@ -606,16 +618,16 @@
     "kho": "Đông Hưng",
     "tinh": "Hưng Yên",
     "hom_nay": {
-     "ml": 9,
-     "spk": 349
+     "ml": 8,
+     "spk": 346
     },
     "ngay_mai_cho_giao": {
-     "ml": 1,
-     "spk": 29
+     "ml": 2,
+     "spk": 141
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 29
+     "spk": 30
     },
     "nang_luc": {
      "ml": 20,
@@ -627,15 +639,15 @@
     "tinh": "Hải Phòng",
     "hom_nay": {
      "ml": 1,
-     "spk": 125
+     "spk": 137
     },
     "ngay_mai_cho_giao": {
      "ml": 0,
-     "spk": 28
+     "spk": 48
     },
     "ngay_kia_da_hen": {
      "ml": 4,
-     "spk": 8
+     "spk": 7
     },
     "nang_luc": {
      "ml": 10,
@@ -647,11 +659,11 @@
     "tinh": "Hải Phòng",
     "hom_nay": {
      "ml": 5,
-     "spk": 138
+     "spk": 181
     },
     "ngay_mai_cho_giao": {
-     "ml": 1,
-     "spk": 21
+     "ml": 3,
+     "spk": 27
     },
     "ngay_kia_da_hen": {
      "ml": 5,
@@ -666,16 +678,16 @@
     "kho": "Hải Phòng",
     "tinh": "Hải Phòng",
     "hom_nay": {
-     "ml": 9,
-     "spk": 321
+     "ml": 10,
+     "spk": 421
     },
     "ngay_mai_cho_giao": {
      "ml": 8,
-     "spk": 77
+     "spk": 109
     },
     "ngay_kia_da_hen": {
      "ml": 11,
-     "spk": 43
+     "spk": 41
     },
     "nang_luc": {
      "ml": 25,
@@ -687,15 +699,15 @@
     "tinh": "Quảng Ninh",
     "hom_nay": {
      "ml": 2,
-     "spk": 39
+     "spk": 52
     },
     "ngay_mai_cho_giao": {
      "ml": 0,
-     "spk": 2
+     "spk": 11
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 7
+     "spk": 6
     },
     "nang_luc": {
      "ml": 10,
@@ -707,15 +719,15 @@
     "tinh": "Quảng Ninh",
     "hom_nay": {
      "ml": 8,
-     "spk": 40
+     "spk": 58
     },
     "ngay_mai_cho_giao": {
-     "ml": 1,
-     "spk": 1
+     "ml": 2,
+     "spk": 7
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 7
+     "spk": 8
     },
     "nang_luc": {
      "ml": 10,
@@ -727,15 +739,15 @@
     "tinh": "Quảng Ninh",
     "hom_nay": {
      "ml": 0,
-     "spk": 75
+     "spk": 85
     },
     "ngay_mai_cho_giao": {
-     "ml": 1,
-     "spk": 18
+     "ml": 0,
+     "spk": 28
     },
     "ngay_kia_da_hen": {
      "ml": 0,
-     "spk": 9
+     "spk": 10
     },
     "nang_luc": {
      "ml": 10,
@@ -1079,23 +1091,23 @@
  },
  "anh": {
   "ban_kem": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem.jpg?v=mydzj5mo",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-nho.jpg?v=mydzj5mo",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-the.jpg?v=mydzj5mo",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem.jpg?v=mye630ho",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-nho.jpg?v=mye630ho",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-the.jpg?v=mye630ho",
    "w": 1024,
    "h": 828
   },
   "ban_kem_ngay": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay.jpg?v=mydzj5mo",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-nho.jpg?v=mydzj5mo",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-the.jpg?v=mydzj5mo",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay.jpg?v=mye630ho",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-nho.jpg?v=mye630ho",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-the.jpg?v=mye630ho",
    "w": 1024,
    "h": 506
   },
   "don_hang_ghld": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld.jpg?v=mydzj5mo",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-nho.jpg?v=mydzj5mo",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-the.jpg?v=mydzj5mo",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld.jpg?v=mye630ho",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-nho.jpg?v=mye630ho",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-the.jpg?v=mye630ho",
    "w": 1024,
    "h": 610
   }
