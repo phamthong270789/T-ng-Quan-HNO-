@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "tao_luc": "2027-01-02 11:56 (giờ VN)",
+ "tao_luc": "2027-01-02 12:19 (giờ VN)",
  "link": "https://phamthong270789.github.io/T-ng-Quan-HNO-/",
  "ghi_chu": "Số tổng vùng Hà Nội +, cùng số với trang. Không có tên thợ, mã đơn hay thông tin khách.",
  "ban_kem": {
@@ -47,7 +47,13 @@
     "kpi_dv_da_lam": 1,
     "muc_tieu_dv": 180,
     "dat_kpi_dv": 0.0056,
-    "dat_muc_tieu_ban_kem": 0.0222
+    "dat_muc_tieu_ban_kem": 0.0222,
+    "dv_sp_theo_ngay": {
+     "02": [
+      4,
+      0
+     ]
+    }
    },
    {
     "chi_nhanh": "Hưng Yên",
@@ -61,7 +67,17 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 170,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0529
+    "dat_muc_tieu_ban_kem": 0.0529,
+    "dv_sp_theo_ngay": {
+     "01": [
+      6,
+      0
+     ],
+     "02": [
+      3,
+      0
+     ]
+    }
    },
    {
     "chi_nhanh": "Cẩm Phả",
@@ -75,7 +91,17 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 190,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0316
+    "dat_muc_tieu_ban_kem": 0.0316,
+    "dv_sp_theo_ngay": {
+     "01": [
+      3,
+      0
+     ],
+     "02": [
+      3,
+      0
+     ]
+    }
    },
    {
     "chi_nhanh": "Bắc Giang",
@@ -89,7 +115,17 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 460,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0087
+    "dat_muc_tieu_ban_kem": 0.0087,
+    "dv_sp_theo_ngay": {
+     "01": [
+      2,
+      1
+     ],
+     "02": [
+      0,
+      1
+     ]
+    }
    },
    {
     "chi_nhanh": "Tam Hiệp",
@@ -103,7 +139,13 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 713,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0028
+    "dat_muc_tieu_ban_kem": 0.0028,
+    "dv_sp_theo_ngay": {
+     "02": [
+      0,
+      1
+     ]
+    }
    },
    {
     "chi_nhanh": "Đông Hưng",
@@ -117,7 +159,13 @@
     "kpi_dv_da_lam": 1,
     "muc_tieu_dv": 550,
     "dat_kpi_dv": 0.0018,
-    "dat_muc_tieu_ban_kem": 0.0273
+    "dat_muc_tieu_ban_kem": 0.0273,
+    "dv_sp_theo_ngay": {
+     "01": [
+      12,
+      1
+     ]
+    }
    },
    {
     "chi_nhanh": "Gia Lộc",
@@ -131,7 +179,13 @@
     "kpi_dv_da_lam": 1,
     "muc_tieu_dv": 340,
     "dat_kpi_dv": 0.0029,
-    "dat_muc_tieu_ban_kem": 0.0265
+    "dat_muc_tieu_ban_kem": 0.0265,
+    "dv_sp_theo_ngay": {
+     "01": [
+      4,
+      3
+     ]
+    }
    },
    {
     "chi_nhanh": "An Lão",
@@ -145,7 +199,13 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 220,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0273
+    "dat_muc_tieu_ban_kem": 0.0273,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      7
+     ]
+    }
    },
    {
     "chi_nhanh": "Hạ Long",
@@ -159,7 +219,13 @@
     "kpi_dv_da_lam": 1,
     "muc_tieu_dv": 110,
     "dat_kpi_dv": 0.0091,
-    "dat_muc_tieu_ban_kem": 0.0273
+    "dat_muc_tieu_ban_kem": 0.0273,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      2
+     ]
+    }
    },
    {
     "chi_nhanh": "Hoài Đức",
@@ -173,7 +239,13 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 480,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0042
+    "dat_muc_tieu_ban_kem": 0.0042,
+    "dv_sp_theo_ngay": {
+     "01": [
+      1,
+      0
+     ]
+    }
    },
    {
     "chi_nhanh": "Đông Anh",
@@ -187,7 +259,13 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 460,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0022
+    "dat_muc_tieu_ban_kem": 0.0022,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      1
+     ]
+    }
    },
    {
     "chi_nhanh": "Văn Lâm",
@@ -201,7 +279,8 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 350,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0029
+    "dat_muc_tieu_ban_kem": 0.0029,
+    "dv_sp_theo_ngay": {}
    },
    {
     "chi_nhanh": "Hải Phòng",
@@ -215,7 +294,13 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 570,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0.0018
+    "dat_muc_tieu_ban_kem": 0.0018,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      1
+     ]
+    }
    },
    {
     "chi_nhanh": "Sơn Tây",
@@ -229,7 +314,8 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 210,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0
+    "dat_muc_tieu_ban_kem": 0,
+    "dv_sp_theo_ngay": {}
    },
    {
     "chi_nhanh": "Chương Mỹ",
@@ -243,7 +329,8 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 180,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0
+    "dat_muc_tieu_ban_kem": 0,
+    "dv_sp_theo_ngay": {}
    },
    {
     "chi_nhanh": "Thường Tín",
@@ -257,7 +344,8 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 277,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0
+    "dat_muc_tieu_ban_kem": 0,
+    "dv_sp_theo_ngay": {}
    },
    {
     "chi_nhanh": "Tiên Du",
@@ -271,7 +359,13 @@
     "kpi_dv_da_lam": 0,
     "muc_tieu_dv": 630,
     "dat_kpi_dv": 0,
-    "dat_muc_tieu_ban_kem": 0
+    "dat_muc_tieu_ban_kem": 0,
+    "dv_sp_theo_ngay": {
+     "01": [
+      0,
+      1
+     ]
+    }
    }
   ]
  },
@@ -979,23 +1073,23 @@
  },
  "anh": {
   "ban_kem": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem.jpg?v=mydy93r8",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-nho.jpg?v=mydy93r8",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-the.jpg?v=mydy93r8",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem.jpg?v=mydz2vb1",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-nho.jpg?v=mydz2vb1",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-the.jpg?v=mydz2vb1",
    "w": 1024,
    "h": 828
   },
   "ban_kem_ngay": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay.jpg?v=mydy93r8",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-nho.jpg?v=mydy93r8",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-the.jpg?v=mydy93r8",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay.jpg?v=mydz2vb1",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-nho.jpg?v=mydz2vb1",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/ban-kem-ngay-the.jpg?v=mydz2vb1",
    "w": 1024,
    "h": 506
   },
   "don_hang_ghld": {
-   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld.jpg?v=mydy93r8",
-   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-nho.jpg?v=mydy93r8",
-   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-the.jpg?v=mydy93r8",
+   "goc": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld.jpg?v=mydz2vb1",
+   "nho": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-nho.jpg?v=mydz2vb1",
+   "the": "https://phamthong270789.github.io/T-ng-Quan-HNO-/anh/don-hang-ghld-the.jpg?v=mydz2vb1",
    "w": 1024,
    "h": 610
   }
